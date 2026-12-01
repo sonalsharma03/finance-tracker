@@ -1,40 +1,35 @@
-# 💰 Personal Finance Tracker
+# Pennywise — Personal Finance Tracker
 
-A responsive Personal Finance Tracker built with React that helps users manage their income and expenses. It supports adding, editing, deleting, searching, filtering, sorting, and visualizing transactions using interactive charts.
+A polished personal finance dashboard built with React. Track income and expenses, review cash flow, and understand spending patterns.
 
----
+## Features
 
-## 🚀 Features
+- Add, edit and delete transactions
+- Search transactions by description or category
+- Filter by income or expense and sort by date or amount
+- Dashboard summary for balance, income, expenses and savings rate
+- Monthly cash-flow chart and expense category breakdown
+- Local browser persistence with `localStorage`
+- Responsive desktop and mobile layout
 
-- ➕ Add new transactions
-- ✏️ Edit existing transactions
-- 🗑️ Delete transactions
-- 🔍 Search transactions by title
-- 🎯 Filter by Income or Expense
-- ↕️ Sort by Newest, Oldest, Highest Amount, and Lowest Amount
-- 💾 Save data using Local Storage
-- 📊 Interactive Pie Chart (Recharts)
-- 💳 Dashboard with Balance, Income, and Expense summary
-- 📱 Responsive UI using Bootstrap
+## Tech stack
 
-- 
-## 📸 Screenshots
+- React 19 + Vite 8
+- JavaScript (ES modules)
+- Recharts 3
+- Custom responsive CSS
 
-![Dashboard](./Screenshots/screenshot.png)
+## Run locally
 
-![Transactions](./Screenshots/ft1.png)
+```bash
+npm install
+npm run dev
+```
 
+## Build
 
-## 🛠️ Technologies Used
+```bash
+npm run build
+```
 
-- React.js
-- JavaScript (ES6+)
-- Bootstrap 5
-- Recharts
-- CSS Modules
-- HTML5
-- Local Storage API
-
-- 
-## 👩‍💻 Author Sonal Sharma
-https://github.com/sonalsharma03
+> Transactions are currently saved in the browser using localStorage. A Node.js API and database can be added in the backend phase.
