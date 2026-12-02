@@ -19,6 +19,10 @@ A polished personal finance dashboard built with React. Track income and expense
 - Recharts 3
 - Custom responsive CSS
 
+##Screenshot 
+<img width="1901" height="902" alt="image" src="https://github.com/user-attachments/assets/28de3534-e0f1-490a-8295-65e242412fcb" />
+
+
 ## Run locally
 
 ```bash
